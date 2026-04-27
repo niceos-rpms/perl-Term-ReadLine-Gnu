@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Term-ReadLine-Gnu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Term-ReadLine-Gnu",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Term-ReadLine-Gnu"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.47-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca676705a14bb6113d0a2e4dacb7e7a155a957022a69732fd390686dffcc8e83"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c97eac895ceeb9bab88e57d391523add78f830e593a43c79c223be531b06c9ae"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Term-ReadLine-Gnu@1.47-1",
+      "type": "library",
+      "version": "1.47-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b07ac8a9b494c50aa87a40dccab3f879b92eb9527ac0f2ded5d4743d166b649"
+        }
+      ],
+      "name": "Term-ReadLine-Gnu-1.47.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/H/HA/HAYASHI/Term-ReadLine-Gnu-1.47.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Term-ReadLine-Gnu-1.47.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3642bc0b4106f3d26de509a723dc47e641c0f9c7fea20b372cb4740b635c1228"
+        }
+      ],
+      "name": "0001-Force-TERM-vt100-for-readline-test.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-Term-ReadLine-Gnu/raw/rawhide/f/0001-Force-TERM-vt100-for-readline-test.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "0001-Force-TERM-vt100-for-readline-test.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Term-ReadLine-Gnu"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Term-ReadLine-Gnu",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Term-ReadLine-Gnu"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.47-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ca676705a14bb6113d0a2e4dacb7e7a155a957022a69732fd390686dffcc8e83"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c97eac895ceeb9bab88e57d391523add78f830e593a43c79c223be531b06c9ae"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Term-ReadLine-Gnu@1.47-1",
+      "type": "library",
+      "version": "1.47-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

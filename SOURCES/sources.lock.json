@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "Term-ReadLine-Gnu-1.47.tar.gz",
+      "gost12": "83fc2a0e2a67cf49836d768098badafcf5eec1227f82893c013165e58ff3d87b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Term-ReadLine-Gnu-1.47.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/H/HA/HAYASHI/Term-ReadLine-Gnu-1.47.tar.gz",
+      "sha256": "3b07ac8a9b494c50aa87a40dccab3f879b92eb9527ac0f2ded5d4743d166b649",
+      "size": 217825,
+      "token": "https://cpan.metacpan.org/authors/id/H/HA/HAYASHI/Term-ReadLine-Gnu-1.47.tar.gz",
+      "wanted": "Term-ReadLine-Gnu-1.47.tar.gz"
+    },
+    {
+      "dst_name": "0001-Force-TERM-vt100-for-readline-test.patch",
+      "gost12": "c559fc24141766c54b00d41c850dab963d3e3a43f9f8b2ec3a4875c1c375beb6",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "0001-Force-TERM-vt100-for-readline-test.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-Term-ReadLine-Gnu/raw/rawhide/f/0001-Force-TERM-vt100-for-readline-test.patch",
+      "sha256": "3642bc0b4106f3d26de509a723dc47e641c0f9c7fea20b372cb4740b635c1228",
+      "size": 491,
+      "token": "https://src.fedoraproject.org/rpms/perl-Term-ReadLine-Gnu/raw/rawhide/f/0001-Force-TERM-vt100-for-readline-test.patch",
+      "wanted": "0001-Force-TERM-vt100-for-readline-test.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Term-ReadLine-Gnu",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.47-1",
+    "name": "perl-Term-ReadLine-Gnu",
+    "release": "1",
+    "version": "1.47"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Term-ReadLine-Gnu.spec",
+    "gost12": "9b5556caa041ebb941e8afbca3ae540df3e5650db97e3ccc44ceb783c25d5270",
+    "preprocessed_sha256": "cf7a7c2ea4043067e4f20fb6ac2f48c7d2d8c6a53947585e940c27a81a39d579",
+    "sha256": "ca676705a14bb6113d0a2e4dacb7e7a155a957022a69732fd390686dffcc8e83"
+  }
+}
